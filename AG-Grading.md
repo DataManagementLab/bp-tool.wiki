@@ -8,4 +8,4 @@ AG grading consists of three stages:
 2. Once opened, AGs can freely give grades anytime. All given grades are recorded and displayed to AGs and the Orga team. By default, the most recent grading is the valid one.
 3. At a date determined by the Orga team, the grading is closed. All gradings after this date are by default not valid and must be manually chosen by the Orga team.
 
-Currently, the grading system depends on pretix for authentication of AGs. Each pretix order is associated with a secret which has to be included in the URL and is checked via an API call to pretix.
+Currently, the grading system depends on pretix for authentication of AGs and identification of the relevant project. Every project has a pretix order and each pretix order is associated with a secret which has to be included in the URL and is checked via an API call to pretix.
